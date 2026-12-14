@@ -1,6 +1,6 @@
 # Quyết định bàn giao · Day 27
 
-Nguồn bằng chứng của P4 gồm cờ chạy theo ngưỡng của P1 và xác nhận của P3 tại commit `078e17a`. Có 8 cờ trên sequence 01–04. P3 xác nhận đúng 4 cờ ở sequence 03. Bốn cờ còn lại đang chờ kiểm. Trong `qc6.csv`, số cờ của từng camera chỉ tính các cờ có mã camera. Ba cờ 3D đã xác nhận được ghi theo track ở bảng dưới.
+Trong 8 cờ trên sequence 01–04, P3 đã xác nhận 4 cờ ở sequence 03 và P4 xác nhận 2 cờ ở sequence 04 trên CVAT (job 36). Hai cờ ở sequence 01 còn chờ kiểm. Phát hiện về track 8 và 10 nằm ngoài bộ cờ tự động. Phiếu QC đếm cờ theo camera, còn bảng dưới ghi riêng lỗi 3D theo track.
 
 | Sequence | Đơn vị (camera/track/đoạn) | Quyết định | Con số làm bằng chứng | Điều kiện |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,8 @@ Nguồn bằng chứng của P4 gồm cờ chạy theo ngưỡng của P1 và x�
 | sequence_03 | cam01 và cam03 | Hold | Trung vị xe đỗ / xe chạy lần lượt là 2,2 / 1,7 px trên cam01 và 2,1 / 2,2 px trên cam03. | Kiểm mẫu ảnh của từng camera trước khi bàn giao. |
 | sequence_03 | track 2, frame 6–9 | Rework · `LBL` | P3 xác nhận trục cuboid lật 180° giữa frame 5 và 6 khi xe gần như đứng yên. Frame 10 trở lại đúng hướng. | Sửa yaw ở frame 6–9 rồi kiểm liên tục qua frame 5–10. |
 | sequence_03 | track 4 và 6, frame 12–19 | Rework · `LBL` | Hai cờ `implied_speed` báo 84 m/s ở bước frame 11→12. P3 xác nhận cuboid nhảy khoảng 8,4 m sang xe bên kia và ID bị tráo đến frame 19. | Khôi phục ID đúng trên hai xe. Kiểm tính liên tục qua frame 11→12 và đến hết frame 19. |
-| sequence_04 | track 5, frame 0–19 | Hold | `size_plausible` báo cuboid dài 9,50 m, vượt cận trên 6,0 m cho lớp xe con. | Đối chiếu kích thước với đám điểm và lớp đối tượng trước khi gán nguyên nhân. |
-| sequence_04 | track 90, frame 4–11 | Hold | `no_support` báo cuboid có dưới 10 điểm LiDAR. | Kiểm ảnh và LiDAR để phân biệt cuboid ma với đối tượng bị che hoặc có ít điểm. |
-| sequence_04 | cam01, cam03 và cam05 | Hold | Hai cờ ở sequence này đều thuộc track 3D. Chưa có xác nhận theo camera. | Kiểm mẫu từng camera và đối chiếu riêng các cờ 3D trước khi bàn giao. |
+| sequence_04 | track 5, frame 0–19 | Rework · `LBL` | P4 xác nhận sai kích thước trên CVAT. Cả 20 frame đều ghi chiều dài 9,50 m, vượt cận trên của lớp xe con 3,50 m. | Chỉnh cuboid theo thân xe và điểm LiDAR, kiểm tra lại kích thước và độ ổn định trên cả track. |
+| sequence_04 | track 8 và 10, frame 0–19 | Rework · `LBL` | P4 xác nhận trên CVAT cả hai cuboid cùng bao quanh một xe trong 20/20 frame. Hai tâm cách nhau 0,07 m ở frame 8 và 2,36 m ở frame 19. | Đối chiếu với LiDAR để chọn và chỉnh cuboid phù hợp. Kiểm lại cả 20 frame để bảo đảm xe có đúng một cuboid mỗi frame và một ID xuyên suốt. |
+| sequence_04 | track 90, frame 4–11 | Rework · `LBL` | P4 quan sát box thứ 11 thừa từ frame 4. Đây là track 90, chỉ xuất hiện ở frame 4–11 và có dưới 10 điểm LiDAR theo cờ `no_support`. | Loại box thừa trong 8 frame, kiểm lại hai mốc 3→4 và 11→12 để bảo đảm các xe thật vẫn đủ nhãn. |
+| sequence_04 | cam01, cam03 và cam05 | Hold | Hai cờ tự động thuộc track 3D. Chưa có bằng chứng riêng cho từng camera. | Kiểm mẫu từng camera và ghi nhận kết quả theo frame. |
 | sequence_05 | cam01, cam03 và cam05 | Hold | Chưa có tag `lock-d27` và `flags_holdout.csv` trong repo. | P2 chạy holdout một lần sau khi push tag, rồi P4 cập nhật kết luận theo kết quả và bằng chứng của từng camera. |

@@ -8,9 +8,9 @@ sequence_02,cam05,,chua_kiem,,,,Hold,Detector báo 0 cờ; kiểm mẫu ảnh tr
 sequence_03,cam01,,chua_kiem,,,,Hold,"Xe đỗ 2,2 px và xe chạy 1,7 px; kiểm mẫu ảnh cam01 trước khi bàn giao."
 sequence_03,cam03,,chua_kiem,,,,Hold,"Xe đỗ 2,1 px và xe chạy 2,2 px; kiểm mẫu ảnh cam03 trước khi bàn giao."
 sequence_03,cam05,,co,1,0,SNS,Rework,Sửa đồng bộ camera–LiDAR ở frame 0–9 và kiểm lại theo ngưỡng moving_px của nhóm; xác định riêng phạm vi lệch ở frame 10–19.
-sequence_04,cam01,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam01; xác nhận riêng hai cờ 3D ở track 5 và 90 trước khi bàn giao.
-sequence_04,cam03,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam03; xác nhận riêng hai cờ 3D ở track 5 và 90 trước khi bàn giao.
-sequence_04,cam05,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam05; xác nhận riêng hai cờ 3D ở track 5 và 90 trước khi bàn giao.
+sequence_04,cam01,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam01; kiểm lại track 5 và 90 sau sửa. Với cặp 8/10 cần xác minh xe có đúng một cuboid mỗi frame và một ID xuyên suốt frame 0–19.
+sequence_04,cam03,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam03; kiểm lại track 5 và 90 sau sửa. Với cặp 8/10 cần xác minh xe có đúng một cuboid mỗi frame và một ID xuyên suốt frame 0–19.
+sequence_04,cam05,,chua_kiem,,,,Hold,Kiểm tra mẫu ảnh cam05; kiểm lại track 5 và 90 sau sửa. Với cặp 8/10 cần xác minh xe có đúng một cuboid mỗi frame và một ID xuyên suốt frame 0–19.
 sequence_05,cam01,,chua_kiem,,,,Hold,Nhận gói holdout sau tag lock-d27; chạy một lần với ngưỡng đã khóa; đối chiếu cờ của camera và ghi bằng chứng QC.
 sequence_05,cam03,,chua_kiem,,,,Hold,Nhận gói holdout sau tag lock-d27; chạy một lần với ngưỡng đã khóa; đối chiếu cờ của camera và ghi bằng chứng QC.
 sequence_05,cam05,,chua_kiem,,,,Hold,Nhận gói holdout sau tag lock-d27; chạy một lần với ngưỡng đã khóa; đối chiếu cờ của camera và ghi bằng chứng QC.
