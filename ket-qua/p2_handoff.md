@@ -7,9 +7,8 @@ Dữ liệu nằm trong thư mục được Git bỏ qua.
 
 - Đã tạo `track_health_01.csv` đến `track_health_04.csv`: tổng cộng 41 track.
 - Đã pull commit P1 `4485e82` và chạy lại `flags_01.csv` đến `flags_04.csv` bằng `ket-qua/thresholds.yaml` của P1. Kết quả vẫn là 2 / 0 / 4 / 2 cờ.
-- `checked` và `correct` để trống: chưa có xác nhận bằng mắt của nhóm.
-- Chưa chạy sequence 05; gói practice không chứa sequence này. Chưa có tag `lock-d27`.
-- Không ghi nhật ký thay P3 và không kết luận nguyên nhân gốc thay P4.
+- P3 ghi nhận 4/4 cờ sequence 03 là đúng trong 3 lượt kiểm tra. Một lượt kiểm tra cả track 4 và 6. Với cam05, P3 dùng phép chiếu ước lượng.
+- Codex đã xem trên CVAT và đối chiếu số liệu cho bốn cờ 01 và 04. Các dòng Codex-AI cần người kiểm lại.
 
 ## Cờ theo ngưỡng P1 để nhóm kiểm tra
 
@@ -27,24 +26,13 @@ yaw jump lớn nhất 180° (sequence 03, track 2).
 Tốc độ trong bảng sức khỏe là trung vị, nên vẫn cần luật implied_speed
 để bắt bước nhảy ngắn của track 4 và 6.
 
-## Lệnh tái lập trên sequence 01–04
+## Đối chiếu số liệu cho bốn cờ do AI kiểm tra
 
-Đã nhận `ket-qua/thresholds.yaml` của P1. Các lệnh từ gốc repo bằng PowerShell:
+Các phép đo dưới đây dùng mã của lab và ngưỡng P1. Xem lượt thực tế tại audit_log.csv. Cột cuối là hướng dẫn kiểm lại.
 
-```powershell
-foreach ($s in "01","02","03","04") {
-  python -X utf8 -m labkit --health "sequence_$s" --thresholds ket-qua/thresholds.yaml
-  python -X utf8 scripts/fusion_checks_l2.py --seq "data/sequence_$s" --thresholds ket-qua/thresholds.yaml --out "ket-qua/flags_$s.csv"
-}
-```
-
-Các lệnh này ghi lại CSV; thực hiện trước khi cập nhật xác nhận của nhóm.
-P2 chỉ điền `checked=yes`, `correct=yes|no` khi nhóm đã xác nhận cờ tương ứng.
-P3 giữ `audit_log.csv` và bảng precision. Khi ngưỡng đã khóa và có
-sequence 05, P2 mới chạy holdout đúng một lần.
-
-## Kiểm tra đã thực hiện
-
-`python -X utf8 check_setup.py` chạy thành công; cả tám lệnh sinh CSV
-đều trả mã 0. Kiểm tra CSV có đúng cột, đủ sequence và cờ chưa xác nhận.
-Chưa kiểm checkpoint nhóm vì TEAM và hồ sơ các vai khác còn chưa hoàn thiện.
+| Cờ | Số đo | Cần đối chiếu trên CVAT |
+| --- | --- | --- |
+| 01 · calib_step | Trên cam03, trung vị độ lệch xe đỗ và xe chạy lần lượt là 1,37 và 2,89 px ở frame 0–7, tăng lên 18,71 và 20,53 px ở frame 8–19. | So frame 7 và 8 trên cam03. Track 2 đứng yên tăng từ 0,8 lên 15,8 px, track 7 đang chạy tăng từ 3,0 lên 23,6 px. Kiểm tra cả hai có lệch cùng hướng không. |
+| 01 · size_drift | Track 3 dài 4,35 m ở frame 9 và 5,44 m ở frame 10, tăng 25%. | So hai frame trong khung 3D và cam01, kiểm tra phần box kéo dài có vượt thân xe không. |
+| 04 · size_plausible | Track 5 dài 9,50 m suốt 20 frame, vượt giới hạn 6 m của lớp xe con. | Xem cam01 frame 9 cùng đám điểm để phân biệt xe dài thực tế với box bao thừa. |
+| 04 · no_support | Track 90 có 0 điểm trong box sau lọc mặt đường ở từng frame 4–11. | Xem khung 3D frame 4 và 11, kiểm tra vùng quét và che khuất trước khi kết luận box ma. |
