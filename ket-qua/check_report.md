@@ -23,3 +23,7 @@ Trên trục dài của box, lấy phân vị 99 trừ phân vị 1 của tọa 
 P3 xác nhận 4/4 cờ sequence 03 qua 3 lượt. P2 kiểm tra 4/4 cờ còn lại của sequence 01 và 04 trên CVAT 2.85 và đối chiếu số đo, ghi 13 lượt trong nhật ký, gồm 12 ảnh và một lượt 3D. Tính cả 2 ảnh mới của P1 (xem đoạn bổ sung dưới), tổng là 18/30 lượt. Không có cờ sai quan sát được. Mẫu nhỏ và thiếu nhãn chuẩn nên chưa suy ra recall.
 
 Bổ sung P1: P1 tự xem calib_step (cam03 và cam05, frame 2 và 10, track 9), xác nhận thêm cho cờ này. Thêm 2 ảnh mới (frame 2), tổng 18/30. sequence_01 dùng 11 lượt, vượt giới hạn 10 lượt/sequence. Hai ảnh frame 10 đã có trong nhật ký nên không tính thêm.
+
+Hold-out sequence_05 (không tính vào precision thực hành): implied_speed track 3 và 8 đã xem trong khung 3D, đúng 2/2 (tráo ID tại frame 15, LBL). calib_step cam01 frame 12-19 chưa xem ảnh.
+
+Khi xem khung 3D seq05, CVAT hiện kèm ảnh thu nhỏ cam01, cam03, cam05. P3 có nhìn và nhận xét ở frame 14 và 15 (6 cặp frame-camera, không mở riêng ảnh nào); ảnh thu nhỏ cũng hiện ở frame 0, 16, 19. Các lượt này chưa tính trong audit_log.csv, chờ thống nhất cách tính.
