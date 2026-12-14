@@ -4,12 +4,12 @@
 
 - Họ tên: Phạm Tiến Dũng
 - MSSV: 2A202603061
-- Email: ...
+- Email: 26ai.dungpt3@vinuni.edu.vn
 - Bí danh & vai trò trong nhóm: P3, Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt), phụ trách seq03
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
 
-- Ngưỡng đã đề xuất và con số làm căn cứ: ...
+- Ngưỡng đã đề xuất và con số làm căn cứ: Không đề xuất riêng, P1 chốt; tôi đối chiếu `yaw_jump_deg: 120` với track 2 nhảy 180°.
 - Một cờ đã xem trên CVAT (seq / frame / track / camera, đúng hay sai, vì sao): sequence_03 / frame 12 / track 4 và 6 / khung 3D. Cờ `implied_speed` (84 m/s, frame 11–12) đúng: box track 4 nhảy khoảng 8,4 m sang xe của track 6 và ngược lại, kích thước box cũng tráo theo. Đây là tráo ID (`LBL`), kéo dài frame 12–19.
 - Một lần đổi ý khi thấy số liệu mới: Cờ `moving_only` chỉ báo cam05 lệch ở frame 0–9. Khi đo độ lệch thời gian bằng calibration, xe chạy vẫn lệch khoảng +2 frame (0,2 s) sau frame 9, nên không còn giới hạn lỗi ở frame 0–9. Tín hiệu ở frame 16–19 yếu hơn.
 - Dấu hiệu tin nhất để phân biệt calibration và đồng bộ: So xe đỗ với xe chạy trên cùng camera. Ở cam05, xe đỗ lệch trung vị 2,1 px còn xe chạy lệch 9,6 px. Lệch calibration thì cả hai nhóm phải lệch như nhau.
