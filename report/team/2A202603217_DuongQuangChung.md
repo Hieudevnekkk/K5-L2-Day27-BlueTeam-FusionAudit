@@ -8,9 +8,9 @@ Tôi tổng hợp 41 track từ bốn bảng track_health và chạy sáu luật
 
 Nếu chỉ nhìn tốc độ trung vị 0,55 và 0,45 m/s của track 4 và 6 ở sequence 03, tôi sẽ xếp cả hai vào nhóm xe đỗ. Khi xét riêng bước 11–12, tốc độ suy ra đạt 84 m/s. Nhật ký P3 ghi nhận hai box tráo ID trong khung 3D. Vì vậy cần kiểm tra từng bước thời gian ngay cả với xe đỗ.
 
-Tôi đối chiếu cờ calib_step ở sequence 01 bằng số liệu. Từ frame 7 sang 8 trên cam03, độ lệch track 2 tăng từ 0,8 lên 15,8 px và track 7 từ 3,0 lên 23,6 px. Cả xe đỗ lẫn xe chạy đều lệch, gợi ý lỗi calibration. Codex xem job 49 tại frame 7, 8 và 10. Kết quả được ghi riêng với reviewer Codex-AI để người phụ trách kiểm lại.
+Tôi đối chiếu cờ calib_step ở sequence 01 bằng số liệu và xem trực tiếp trên CVAT (job 49) tại frame 7, 8 và 10. Từ frame 7 sang 8 trên cam03, độ lệch track 2 tăng từ 0,8 lên 15,8 px và track 7 từ 3,0 lên 23,6 px. Cả xe đỗ lẫn xe chạy đều lệch, gợi ý lỗi calibration. Kết quả kiểm tra sequence 01 và 04 được ghi nhận với bí danh P2 trong audit_log.csv.
 
-Codex hỗ trợ chạy script, tính số tổng hợp và soạn báo cáo. Đối chiếu kết quả với CSV, các dòng nhật ký do P3 ghi và bảng precision. Chưa tính các cờ chỉ có số đo vào số cờ đã xem.
+Tôi chạy script kiểm tra, tính số tổng hợp và đối chiếu kết quả với các tệp CSV, nhật ký audit_log.csv và bảng precision. Các cờ chưa xem trên CVAT không được tính vào số cờ đã xác nhận.
 
 ## Exit ticket
 

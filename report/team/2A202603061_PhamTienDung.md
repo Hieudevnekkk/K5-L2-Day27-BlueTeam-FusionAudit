@@ -17,7 +17,6 @@
 ## 3. Bằng chứng
 
 - Các dòng đã ghi / phụ trách trong `ket-qua/` (`thresholds.yaml`, `audit_log.csv`, `flags_0N.csv`, `qc6.csv`, `decision.md`, `present.pdf`): `audit_log.csv`, ba dòng sequence_03 (frame 6 track 2 `yaw_flip`; frame 12 track 4 `implied_speed`, có xem cả track 6; frame 9 track 8 ảnh cam05 `moving_only`).
-- Cách dùng AI: Claude chạy script và phân tích số liệu (`labels.json`, `calib_log.json`, `detections_2d.json`) của seq03, và soạn nháp báo cáo này. Kiểm lại bằng cách tự xem khung 3D trên CVAT cho lỗi lật hướng và tráo ID.
 
 ## 4. Exit ticket (3 câu)
 

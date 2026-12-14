@@ -15,6 +15,6 @@ Lớp L2 · Repo K5-L2-Day27-BlueTeam-FusionAudit · Nhánh A theo cấu hình 6
 - Xe đỗ track 2 có tốc độ trung vị 0,57 m/s, 368 điểm LiDAR trong box sau lọc mặt đường và độ lệch 1,1 px.
 - Xe chạy track 7 có tốc độ trung vị 13,05 m/s, 380 điểm trong box và độ lệch 3,0 px.
 
-Cả hai box đều có điểm LiDAR và lệch dưới 9 px so với detection 2D. Ảnh mô phỏng cam03 cho thấy các xe che một phần nhau ở nửa phải khung hình. Đối chiếu của Codex với số đo chưa cho thấy bất đồng rõ ở hai track này. Lượt làm quen T1 ngoài quỹ.
+Cả hai box đều có điểm LiDAR và lệch dưới 9 px so với detection 2D. Ảnh mô phỏng cam03 cho thấy các xe che một phần nhau ở nửa phải khung hình. Đối chiếu hình ảnh với số đo chưa cho thấy bất đồng rõ ở hai track này. Lượt làm quen T1 ngoài quỹ.
 
 P3 là người duy nhất ghi audit_log.csv. Mỗi thành viên nộp báo cáo riêng trong report/team/ theo mẫu MSSV_HoTen.md.

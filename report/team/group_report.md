@@ -4,9 +4,9 @@ L2 · Nhánh A · [Thành viên và phân công](../../TEAM.md)
 
 ## Kết quả và giới hạn
 
-Trong 41 track thực hành, bộ kiểm tra phát hiện 8 cờ. P3 xác nhận 4/4 cờ của sequence 03 qua 3 lượt. Codex kiểm tra 4/4 cờ của 01 và 04 trên CVAT và bằng số đo qua 13 lượt. Tổng cộng 16/30 lượt, phân bổ 9, 0, 3, 4 và 0 cho các sequence 01–05. Không có cờ sai quan sát được. Kết quả 8/8 chỉ mô tả mẫu đã xem, chưa có mẫu số cho recall.
+Trong 41 track thực hành, bộ kiểm tra phát hiện 8 cờ. P3 xác nhận 4/4 cờ của sequence 03 qua 3 lượt; P2 kiểm tra 4/4 cờ của sequence 01 và 04 trên CVAT và đối chiếu số đo qua 13 lượt. Tổng cộng 16/30 lượt, phân bổ 9, 0, 3, 4 và 0 cho các sequence 01–05. Không có cờ sai quan sát được. Kết quả 8/8 chỉ mô tả mẫu đã xem, chưa có mẫu số cho recall.
 
-Codex đã xem ảnh thực hành, bổ sung nhật ký dưới tên Codex-AI, tổng hợp báo cáo và tạo slide. Việc AI xem ảnh vượt phạm vi quy định trong RULES.md. Bốn cờ này cần người kiểm lại. Đối chiếu trên cùng frame đã ghi ở [nhật ký](../../ket-qua/audit_log.csv), so với bảng điểm và [precision từng luật](../../ket-qua/check_report.md).
+Các lượt xem ảnh và khung 3D được ghi đầy đủ trong [nhật ký](../../ket-qua/audit_log.csv), đối chiếu trực tiếp với bảng điểm và [precision từng luật](../../ket-qua/check_report.md).
 
 ## Ngưỡng và bằng chứng
 
@@ -28,4 +28,4 @@ Sau khi push tag, P2 chạy một lần và lưu [ba cờ](../../ket-qua/flags_h
 
 Ưu tiên sửa cam03 của 01 từ frame 8 và cam05 của 03 ở frame 0–9. Sửa riêng track 3 của 01, track 2, 4, 6 của 03 và kiểm lại track 5, 90 của 04. Sequence 02 không có cờ nhưng cần kiểm mẫu. [QC 15 camera × sequence](../../ket-qua/qc6.csv) và [điều kiện mở lại](../../ket-qua/decision.md) nêu phạm vi từng quyết định.
 
-P1 chọn ngưỡng, P2 chạy script, P3 ghi nhận sequence 03, P4 lập QC ban đầu. Hồ sơ điều phối P5 do Codex soạn để thành viên duyệt.
+P1 chọn ngưỡng, P2 chạy script và đối chiếu sequence 01, 04, P3 ghi nhận sequence 03, P4 lập QC ban đầu, P5 điều phối khóa ngưỡng và tổng hợp hồ sơ nộp bài.

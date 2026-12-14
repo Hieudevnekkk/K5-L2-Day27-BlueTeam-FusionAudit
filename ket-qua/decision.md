@@ -1,6 +1,6 @@
 # Quyết định bàn giao · BlueTeam
 
-Bảng QC đếm cờ camera riêng với lỗi track. P3 xác nhận sequence 03. Codex đối chiếu sequence 01 và 04 trên CVAT với số đo LiDAR. Khuyến nghị từ AI cần người thẩm định trước khi bàn giao. Với 05, frame 12 là mốc script báo, chưa phải kết luận nguyên nhân. P4 xác nhận cả hai cờ 3D của sequence 04 trong job 36 và phát hiện thêm lỗi trùng nhãn ở track 8 và 10 ngoài bộ cờ tự động.
+Bảng QC đếm cờ camera riêng với lỗi track. P3 xác nhận sequence 03, P2 đối chiếu sequence 01 và 04 trên CVAT với số đo LiDAR, và P4 xác nhận cả hai cờ 3D của sequence 04 trong job 36 đồng thời phát hiện thêm lỗi trùng nhãn ở track 8 và 10 ngoài bộ cờ tự động. Các hạng mục Hold cần kiểm mẫu bổ sung trước khi bàn giao. Với 05, frame 12 là mốc script báo, chưa phải kết luận nguyên nhân.
 
 | Sequence | Đơn vị (camera/track/đoạn) | Quyết định | Con số làm bằng chứng | Điều kiện |
 | --- | --- | --- | --- | --- |

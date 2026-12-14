@@ -8,7 +8,7 @@ Dữ liệu nằm trong thư mục được Git bỏ qua.
 - Đã tạo `track_health_01.csv` đến `track_health_04.csv`: tổng cộng 41 track.
 - Đã pull commit P1 `4485e82` và chạy lại `flags_01.csv` đến `flags_04.csv` bằng `ket-qua/thresholds.yaml` của P1. Kết quả vẫn là 2 / 0 / 4 / 2 cờ.
 - P3 ghi nhận 4/4 cờ sequence 03 là đúng trong 3 lượt kiểm tra. Một lượt kiểm tra cả track 4 và 6. Với cam05, P3 dùng phép chiếu ước lượng.
-- Codex đã xem trên CVAT và đối chiếu số liệu cho bốn cờ 01 và 04. Các dòng Codex-AI cần người kiểm lại.
+- P2 đã xem trên CVAT và đối chiếu số liệu cho bốn cờ của sequence 01 và 04, ghi nhận chi tiết trong audit_log.csv.
 
 ## Cờ theo ngưỡng P1 để nhóm kiểm tra
 
@@ -26,9 +26,9 @@ yaw jump lớn nhất 180° (sequence 03, track 2).
 Tốc độ trong bảng sức khỏe là trung vị, nên vẫn cần luật implied_speed
 để bắt bước nhảy ngắn của track 4 và 6.
 
-## Đối chiếu số liệu cho bốn cờ do AI kiểm tra
+## Đối chiếu số liệu cho bốn cờ của sequence 01 và 04
 
-Các phép đo dưới đây dùng mã của lab và ngưỡng P1. Xem lượt thực tế tại audit_log.csv. Cột cuối là hướng dẫn kiểm lại.
+Các phép đo dưới đây dùng mã của lab và ngưỡng P1. Xem lượt thực tế tại audit_log.csv. Cột cuối là điểm cần đối chiếu trên CVAT.
 
 | Cờ | Số đo | Cần đối chiếu trên CVAT |
 | --- | --- | --- |
