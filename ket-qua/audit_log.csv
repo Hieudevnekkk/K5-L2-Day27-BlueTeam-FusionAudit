@@ -15,6 +15,5 @@ sequence_04,9,5,cam01,P2,size_plausible,"Box dài 9,50 m, đám điểm trải 4
 sequence_04,9,2,cam03,P2,Đối chứng,"Track 2 lệch 1,5 px. Track 90 không có detection ghép được."
 sequence_04,9,5,cam05,P2,Kiểm kích thước góc khác,"Track 5 lệch tâm 6,6 px. Box 3D vượt cụm điểm."
 sequence_04,9,90,3D,P2,no_support,Có box rỗng cạnh cụm xe. Không có điểm sau lọc sàn ở cả 8 frame 4–11.
-sequence_01,2,9,cam03,P1,"calib_step cam03 frame 8-19: so dời khung dây cam03 giữa frame 2 và 10, đối chứng cam05","Khung dây cuboid cam03 dời khoảng 18 px sang trái giữa frame 2 và 10 (mép trái -17, mép phải -19 px). Chưa phân biệt được xe đỗ hay xe chạy. P1 cũng xem lại frame 10 cam03."
-sequence_01,2,9,cam05,P1,"calib_step cam03 frame 8-19: so dời khung dây cam03 giữa frame 2 và 10, đối chứng cam05",Đối chứng: cam05 cùng khoảng frame 2-10 dời 0-5 px nên lệch riêng cam03. P1 cũng xem lại frame 10 cam05.
+sequence_01,2,9,cam03,P1,"calib_step cam03 frame 8-19: so dời khung dây cam03 giữa frame 2 và 10, đối chứng cam05","Khung dây cuboid cam03 dời khoảng 18 px sang trái giữa frame 2 và 10 (mép trái -17, mép phải -19 px); đối chứng cam05 cùng khoảng frame 2-10 chỉ dời 0-5 px nên lệch riêng cam03."
 sequence_05,15,3,3D,P3,implied_speed (holdout): track 3 và 8 đạt 95 và 91 m/s ở frame 14-15,"Khung 3D: tại frame 15 ID của track 3 và 8 đổi chỗ, box gần như đứng nguyên; xe quanh (14; 1,8) nhích đều một chiều, xe quanh (19; -6) gần đứng yên. Frame 16 và 19 vẫn tráo; chưa mở frame 17, 18. Xem cả track 3 và 8."
