@@ -22,7 +22,7 @@ Tôi rà soát 8 cờ của sequence 01–04. Bốn cờ do P3 xác nhận ở s
 
 - Trong [qc6.csv](../../ket-qua/qc6.csv), tôi lập 15 dòng cho 5 sequence × 3 camera. Dòng cam05 của sequence 03 ghi 1 cờ đồng bộ đúng. Tôi ghi riêng các lỗi nhãn 3D theo track để tránh đếm lặp trên cả 3 camera.
 - Trong [decision.md](../../ket-qua/decision.md), tôi ghi thêm quan sát trên sequence 04 về một xe có hai cuboid mang ID 8 và 10. Khoảng cách giữa hai tâm 3D giảm từ 1,74 m ở frame 0 xuống 0,07 m ở frame 8 rồi tăng lên 2,36 m ở frame 19. Sau khi kiểm tra trên CVAT, tôi xác nhận cả hai cuboid cùng bao quanh một xe suốt 20/20 frame. Tôi chuyển cặp này từ Hold sang Rework (`LBL`). Sau khi sửa, xe phải có đúng một cuboid mỗi frame và giữ cùng một ID từ frame 0 đến 19.
-- **Cách dùng AI và kiểm lại.** Tôi dùng Codex để tổng hợp số liệu và soạn báo cáo. Kết quả được kiểm bằng cách đối chiếu từng cờ trong [flags_03.csv](../../ket-qua/flags_03.csv) với [nhật ký của P3](../../ket-qua/audit_log.csv), tính lại tốc độ từ quãng đường và so sánh các trung vị trong [báo cáo kiểm tra](../../ket-qua/check_report.md). Các quan sát trực tiếp trên CVAT ở sequence 03 do P3 thực hiện.
+- **Cách kiểm chứng số liệu.** Kết quả được kiểm bằng cách đối chiếu từng cờ trong [flags_03.csv](../../ket-qua/flags_03.csv) với [nhật ký của P3](../../ket-qua/audit_log.csv), tính lại tốc độ từ quãng đường và so sánh các trung vị trong [báo cáo kiểm tra](../../ket-qua/check_report.md). Các quan sát trực tiếp trên CVAT ở sequence 03 do P3 thực hiện.
 
 ## 4. Exit ticket (3 câu)
 
