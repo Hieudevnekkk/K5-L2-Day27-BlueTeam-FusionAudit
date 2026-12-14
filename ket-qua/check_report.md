@@ -3,7 +3,7 @@
 | Luật | Sequence | Cờ báo | Đã xem | Đúng | Sai | Precision (đúng/đã xem) | Ghi chú |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
 | calib_step | 01 | 1 | 0 | | | chưa xem | cam03 frame 8–19 |
-| moving_only | 03 | 1 | 1 | | | chưa kết luận | cam05 frame 0–9; mới xem frame 9 track 8 (box chiếu bằng camera ước lượng, không phải CVAT) |
+| moving_only | 03 | 1 | 1 | 1 | 0 | 1/1 | cam05 frame 0–9; xem frame 9: track 8 lệch, xe đỗ khớp (box chiếu bằng camera ước lượng, không phải CVAT) |
 | size_plausible | 04 | 1 | 0 | | | chưa xem | track 5 |
 | size_drift | 01 | 1 | 0 | | | chưa xem | track 3 frame 10–19 |
 | yaw_flip | 03 | 1 | 1 | 1 | 0 | 1/1 | track 2 frame 6–9, xem trong khung 3D |
