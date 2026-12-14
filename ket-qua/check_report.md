@@ -21,3 +21,5 @@ Trên cam03 của sequence 01, trung vị độ lệch xe đỗ / xe chạy tăn
 Trên trục dài của box, lấy phân vị 99 trừ phân vị 1 của tọa độ điểm trong box sau lọc sàn. Sequence 01 track 3 giữ khoảng 4,35 m ở frame 7 và 10 dù box tăng 25%. Sequence 04 frame 9, track 5 có 375 điểm trải 4,77 m trong box 9,50 m. Track 90 không có điểm trong 8 frame liên tiếp.
 
 P3 xác nhận 4/4 cờ sequence 03. Codex kiểm tra 4/4 cờ còn lại trên CVAT 2.85 và bằng số đo, ghi 13 lượt riêng trong nhật ký, gồm 12 ảnh và một lượt 3D. Tổng 16/30 lượt. Bảng trên gộp hai nguồn, chưa có xác nhận độc lập của người cho 01 và 04. Không có cờ sai quan sát được. Mẫu nhỏ và thiếu nhãn chuẩn nên chưa suy ra recall.
+
+Bổ sung P1: P1 tự xem calib_step (cam03 và cam05, frame 2 và 10, track 9), đây là xác nhận của người cho cờ này. Thêm 2 ảnh mới (frame 2), tổng 18/30. sequence_01 dùng 11 lượt, vượt giới hạn 10 lượt/sequence. Hai ảnh frame 10 đã có trong nhật ký nên không tính thêm.

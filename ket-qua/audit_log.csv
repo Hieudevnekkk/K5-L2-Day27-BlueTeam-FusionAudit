@@ -15,3 +15,5 @@ sequence_04,9,5,cam01,Codex-AI,size_plausible,"Box dài 9,50 m, đám điểm tr
 sequence_04,9,2,cam03,Codex-AI,Đối chứng,"Track 2 lệch 1,5 px. Track 90 không có detection ghép được."
 sequence_04,9,5,cam05,Codex-AI,Kiểm kích thước góc khác,"Track 5 lệch tâm 6,6 px. Box 3D vượt cụm điểm."
 sequence_04,9,90,3D,Codex-AI,no_support,Có box rỗng cạnh cụm xe. Không có điểm sau lọc sàn ở cả 8 frame 4–11.
+sequence_01,2,9,cam03,P1,"calib_step cam03 frame 8-19: so dời khung dây cam03 giữa frame 2 và 10, đối chứng cam05","Khung dây cuboid cam03 dời khoảng 18 px sang trái giữa frame 2 và 10 (mép trái -17, mép phải -19 px). Chưa phân biệt được xe đỗ hay xe chạy. P1 cũng xem lại frame 10 cam03."
+sequence_01,2,9,cam05,P1,"calib_step cam03 frame 8-19: so dời khung dây cam03 giữa frame 2 và 10, đối chứng cam05",Đối chứng: cam05 cùng khoảng frame 2-10 dời 0-5 px nên lệch riêng cam03. P1 cũng xem lại frame 10 cam05.
