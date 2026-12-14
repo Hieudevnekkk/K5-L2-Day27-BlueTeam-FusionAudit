@@ -18,5 +18,5 @@ Bảng QC đếm cờ camera riêng với lỗi track. P3 xác nhận sequence 0
 | sequence_04 | track 90, frame 4–11 | Rework · `LBL` | P4 xác nhận box thứ 11 thừa từ frame 4. Sau lọc sàn có 0 điểm trong cả 8 frame. Nguồn tiền gán nhãn (MDL) là giả thuyết cần kiểm chứng. | Xác minh vùng quét và che khuất trước khi bỏ box thừa. Kiểm lại hai mốc 3→4 và 11→12. |
 | sequence_04 | cả ba camera | Hold | 2 cờ 3D, chỉ kiểm ảnh frame 9. | Kiểm hình chiếu sau sửa ở đầu và cuối đoạn lỗi. |
 | sequence_05 | cam01, frame 12–19 | Hold · nghi SNS | 0,75° so với giới hạn 0,5°. | Đối chiếu xe đỗ và chạy qua frame 12, kiểm tra ngoại tham số. |
-| sequence_05 | track 3 và 8, bước 14–15 | Hold · nghi LBL | 95 và 91 m/s vượt 25 m/s. | So vị trí hai xe ở frame 14–16 để phân biệt tráo ID với một box đặt sai. |
-| sequence_05 | cam03 và cam05 | Hold | 0 cờ camera, chưa có lượt xem. | Kiểm mẫu hai camera và tính liên tục của ID trước khi Release. |
+| sequence_05 | track 3 và 8, frame 15–19 | Rework · `LBL` | P3 ghi nhận hai ID đổi chỗ ở bước 14→15. P4 (Nguyễn Minh Hiếu) đã rà soát số liệu job 37 và xác nhận lỗi kéo dài đến frame 19. Qua bước 14→15, tốc độ theo ID là 94,59 và 90,89 m/s. Ghép theo từng xe cho kết quả 0,38 và 6,54 m/s. | Khôi phục ID 3 cho xe gần đứng yên và ID 8 cho xe đang chạy. Kiểm tra từng bước từ frame 14 đến 19 để bảo đảm ID liên tục và tốc độ không vượt 25 m/s. |
+| sequence_05 | cam03 và cam05 | Hold | 0 cờ camera. P3 đã xem ảnh thu nhỏ ở frame 14 và 15, chưa kiểm tra riêng từng camera. | Kiểm mẫu hình chiếu trên từng camera sau khi sửa ID của hai xe. |

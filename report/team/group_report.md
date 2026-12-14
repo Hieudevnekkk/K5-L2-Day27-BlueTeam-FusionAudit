@@ -22,7 +22,7 @@ Ngưỡng calibration cố định 0,5° tương ứng khoảng 9 px. Luật đ�
 
 ## Phép thử độc lập
 
-Sau khi push tag, P2 chạy một lần và lưu [ba cờ](../../ket-qua/flags_holdout.csv) ở commit 36422cb. Giữ cam01 frame 12–19 để kiểm bước lệch 0,75°. Tại bước 14–15, track 3 và 8 đạt 95 và 91 m/s. Cần đối chiếu hai ID trước khi xác nhận tráo xe. Không dùng ba cờ này để chỉnh ngưỡng hoặc tính precision thực hành.
+Sau khi push tag, P2 chạy một lần và lưu [ba cờ](../../ket-qua/flags_holdout.csv) ở commit 36422cb. Giữ cam01 frame 12–19 để kiểm bước lệch 0,75°. Tại bước 14→15, hai cờ tốc độ 95 và 91 m/s cùng xuất phát từ việc track 3 và 8 bị tráo ID. P3 ghi nhận lỗi trong khung 3D. [P4 (Nguyễn Minh Hiếu)](2A202603091_NguyenMinhHieu.md) đã rà soát số liệu job 37 và xác nhận cần sửa ID ở frame 15–19 (`Rework · LBL`). Không dùng ba cờ này để chỉnh ngưỡng hoặc tính precision thực hành.
 
 ## Bàn giao
 

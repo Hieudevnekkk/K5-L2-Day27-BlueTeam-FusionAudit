@@ -12,5 +12,5 @@ sequence_04,cam01,,chua_kiem,,,,Hold,Kiểm mẫu độc lập sau khi sửa box
 sequence_04,cam03,,chua_kiem,,,,Hold,Kiểm mẫu độc lập sau khi sửa box track 5 và xác minh vùng quét của track 90. Với cặp 8/10 cần xác minh xe có đúng một cuboid mỗi frame và một ID xuyên suốt frame 0–19.
 sequence_04,cam05,,chua_kiem,,,,Hold,Kiểm mẫu độc lập sau khi sửa box track 5 và xác minh vùng quét của track 90. Với cặp 8/10 cần xác minh xe có đúng một cuboid mỗi frame và một ID xuyên suốt frame 0–19.
 sequence_05,cam01,12,chua_kiem,,,,Hold,"So xe đỗ và xe chạy trước và sau frame 12. Xác minh 0,75° và yêu cầu sau sửa không quá 0,5°."
-sequence_05,cam03,,chua_kiem,,,,Hold,"Kiểm mẫu ảnh và đối chiếu ID track 3, 8 ở frame 14–15 trước khi mở lại."
-sequence_05,cam05,,chua_kiem,,,,Hold,"Kiểm mẫu ảnh và đối chiếu ID track 3, 8 ở frame 14–15 trước khi mở lại."
+sequence_05,cam03,,chua_kiem,,,,Hold,Kiểm mẫu hình chiếu trên cam03 sau khi sửa ID track 3 và 8 ở frame 15–19. Kiểm tính liên tục của ID từ frame 14 đến 19.
+sequence_05,cam05,,chua_kiem,,,,Hold,Kiểm mẫu hình chiếu trên cam05 sau khi sửa ID track 3 và 8 ở frame 15–19. Kiểm tính liên tục của ID từ frame 14 đến 19.

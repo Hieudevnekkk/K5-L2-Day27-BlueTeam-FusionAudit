@@ -24,6 +24,14 @@ Tôi rà soát 8 cờ của sequence 01–04. Bốn cờ do P3 xác nhận ở s
 - Trong [decision.md](../../ket-qua/decision.md), tôi ghi thêm quan sát trên sequence 04 về một xe có hai cuboid mang ID 8 và 10. Khoảng cách giữa hai tâm 3D giảm từ 1,74 m ở frame 0 xuống 0,07 m ở frame 8 rồi tăng lên 2,36 m ở frame 19. Sau khi kiểm tra trên CVAT, tôi xác nhận cả hai cuboid cùng bao quanh một xe suốt 20/20 frame. Tôi chuyển cặp này từ Hold sang Rework (`LBL`). Sau khi sửa, xe phải có đúng một cuboid mỗi frame và giữ cùng một ID từ frame 0 đến 19.
 - **Cách kiểm chứng số liệu.** Kết quả được kiểm bằng cách đối chiếu từng cờ trong [flags_03.csv](../../ket-qua/flags_03.csv) với [nhật ký của P3](../../ket-qua/audit_log.csv), tính lại tốc độ từ quãng đường và so sánh các trung vị trong [báo cáo kiểm tra](../../ket-qua/check_report.md). Các quan sát trực tiếp trên CVAT ở sequence 03 do P3 thực hiện.
 
+### Rà soát sequence 05 · Job 37
+
+Tôi đã đối chiếu tọa độ cuboid trong job 37 với dữ liệu LiDAR của sequence 05. Kết quả khớp với [ghi nhận của P3](../../ket-qua/audit_log.csv) về việc track 3 và 8 đổi ID ở bước 14→15. Tôi xác nhận hai [cờ `implied_speed`](../../ket-qua/flags_holdout.csv) cùng xuất phát từ một lỗi tráo ID.
+
+Trong 0,1 giây, nếu bám theo ID gốc, tâm hai cuboid nhảy lần lượt 9,46 m và 9,09 m. Khi ghép theo vị trí và kích thước của từng xe qua bước 14→15, xe gần đứng yên chỉ dịch chuyển 0,04 m, xe đang chạy dịch chuyển 0,65 m. Mỗi cuboid ở frame 14–19 chứa 353–395 điểm LiDAR sau lọc mặt đường. Tọa độ tại frame 17 và 18 cũng cho thấy hai ID vẫn bị tráo.
+
+Tôi chuyển track 3 và 8 từ Hold sang **Rework (`LBL`) ở frame 15–19**. Sau khi sửa, mỗi xe phải giữ đúng ID từ frame 14 đến 19. Riêng cam01 vẫn ở trạng thái Hold vì cần kiểm tra độ lệch hình chiếu qua frame 12.
+
 ## 4. Exit ticket (3 câu)
 
 1. **Xe đỗ khớp ảnh nhưng xe chạy lệch 10 px. Lỗi nhiều khả năng ở đâu, mã nguyên nhân gì?**
